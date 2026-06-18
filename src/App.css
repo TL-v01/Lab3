@@ -1,0 +1,73 @@
+:root{
+	--bg-light: #f5f5f5;
+	--bg-dark: #1e1e1e;
+	--text-light: #000;
+	--text-dark: #fff;
+	--muted: #ccc;
+}
+
+.app-container{
+	min-height: 100vh;
+	padding: 20px;
+	transition: background-color 160ms ease, color 160ms ease;
+}
+.app-container.light{
+	background: var(--bg-light);
+	color: var(--text-light);
+}
+.app-container.dark{
+	background: var(--bg-dark);
+	color: var(--text-dark);
+}
+
+.toggle-btn{
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 10px;
+	border-radius: 6px;
+	border: 1px solid var(--muted);
+	background: transparent;
+	cursor: pointer;
+}
+
+.app-container.light .toggle-btn {
+	color: var(--text-dark);
+}
+
+.app-container.dark .toggle-btn {
+	color: var(--text-light);
+}
+
+.form-row{
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	margin: 12px 0;
+}
+.form-row .input,
+.form-row .select{
+	padding: 6px 8px;
+	border: 1px solid var(--muted);
+	border-radius: 4px;
+}
+.form-row .age{
+	width: 80px;
+}
+.btn{
+	margin-left: 10px;
+	padding: 8px 10px;
+	cursor: pointer;
+}
+
+.majors{ margin-bottom: 8px; }
+.majors span{ margin-right: 8px; cursor: pointer; }
+.majors .active{ font-weight: 700; }
+
+.count{ margin-bottom: 8px; }
+
+.students-table{ width: 100%; border-collapse: collapse; }
+.students-table th,
+.students-table td{ border: 1px solid #ddd; padding: 8px; text-align: left; }
+.students-table th{ background: rgba(0,0,0,0.04); }
+
